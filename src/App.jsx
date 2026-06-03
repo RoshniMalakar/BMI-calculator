@@ -12,8 +12,7 @@ function App() {
     const h = Number(height.current.value);
 
     if (!w || !h) {
-      setBmi("Enter valid values");
-      setShowOutput(true);
+      alert("Enter valid values");
       return;
     }
     const result = (w / (h * h)).toFixed(2);
@@ -44,7 +43,7 @@ function App() {
           </div>
           <div className="gender">
             <div className="male">
-              <input type="radio" name="gender" defaultChecked/>
+              <input type="radio" name="gender" defaultChecked />
               &nbsp;
               <span>Male</span>
             </div>
